@@ -48,7 +48,7 @@ sudo
 swaybg
 telegram-desktop
 tree-sitter-cli
-ttf-iosevkaterm-nerd
+ttf-cascadia-mono-nerd
 unzip
 vala
 vulkan-radeon
