@@ -1,7 +1,7 @@
 {
     "layer": "top",
-    "position": "left",
-    "width": 42,
+    "position": "top",
+    "height": 30,
     "spacing": 0,
     "modules-left": [
         "niri/workspaces"
@@ -19,15 +19,15 @@
         "all-outputs": false
     },
     "clock": {
-        "format": "{:%H\n%M\n<span color=\"#6b6377\">–</span>\n<span color=\"#9f86d6\">%d\n%m</span>}",
+        "format": "{:%H:%M <span color=\"#6b6377\">–</span> <span color=\"#9f86d6\">%d.%m</span>}",
         "tooltip": false,
         "interval": 1,
         "justify": "center",
         "align": 0.5
     },
     "tray": {
-        "icon-size": 20,
-        "spacing": 8,
+        "icon-size": 16,
+        "spacing": 6,
         "show-passive-items": true
     },
     "network": {

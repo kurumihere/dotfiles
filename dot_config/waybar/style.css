@@ -1,6 +1,6 @@
 * {
-    font-family: "IosevkaTerm NF";
-    font-size: 16px;
+    font-family: "CaskaydiaMono NF";
+    font-size: 14px;
     min-height: 0;
     border: none;
     border-radius: 0;
@@ -12,7 +12,7 @@
 window#waybar {
     background: rgba(21, 19, 26, 0.85);
     color: #f2eef5;
-    border-right: 2px solid #3d3649;
+    border-bottom: 2px solid #3d3649;
 }
 
 tooltip {
@@ -28,16 +28,16 @@ tooltip label {
 }
 
 #workspaces {
-    margin-top: 10px;
+    margin-left: 8px;
     padding: 0;
     background: transparent;
     border-radius: 0;
 }
 
 #workspaces button {
-    min-width: 14px;
-    min-height: 24px;
-    margin: 5px 12px;
+    min-width: 18px;
+    min-height: 10px;
+    margin: 6px 4px;
     padding: 0;
     background: #4d445d;
     color: transparent;
@@ -53,9 +53,9 @@ tooltip label {
 }
 
 #workspaces button.active {
-    min-width: 14px;
-    min-height: 36px;
-    margin: 5px 12px;
+    min-width: 28px;
+    min-height: 10px;
+    margin: 6px 4px;
     padding: 0;
     background: #9f86d6;
     color: transparent;
@@ -83,8 +83,8 @@ tooltip label {
 }
 
 #clock {
-    padding: 8px 0;
-    font-size: 15px;
+    padding: 0 6px;
+    font-size: 13px;
     font-weight: 700;
     color: #f2eef5;
     background: transparent;
@@ -93,7 +93,7 @@ tooltip label {
 }
 
 #tray {
-    margin: 6px 0;
+    margin: 0 4px;
     padding: 0;
 }
 
@@ -106,12 +106,12 @@ tooltip label {
 }
 
 #network {
-    margin: 8px 0;
-    min-width: 40px;
-    min-height: 22px;
+    margin: 0 6px;
+    min-width: 20px;
+    min-height: 18px;
     background-repeat: no-repeat;
     background-position: center;
-    background-size: 20px 20px;
+    background-size: 16px 16px;
     background-image: url("/home/kurumi/.config/waybar/icons/adwaita/network-wired.svg");
     color: #ffffff;
 }
@@ -135,12 +135,12 @@ tooltip label {
 }
 
 #pulseaudio {
-    margin: 8px 0 16px 0;
-    min-width: 40px;
-    min-height: 22px;
+    margin: 0 12px 0 6px;
+    min-width: 20px;
+    min-height: 18px;
     background-repeat: no-repeat;
     background-position: center;
-    background-size: 20px 20px;
+    background-size: 16px 16px;
     background-image: url("/home/kurumi/.config/waybar/icons/adwaita/audio-volume-high.svg");
     color: #ffffff;
 }
