@@ -1,6 +1,8 @@
 [Default Applications]
 x-scheme-handler/mailto=helium.desktop
 text/plain=org.gnome.TextEditor.desktop
+audio/flac=com.github.neithern.g4music.desktop
 
 [Added Associations]
 text/plain=org.gnome.TextEditor.desktop;
+audio/flac=com.github.neithern.g4music.desktop;
