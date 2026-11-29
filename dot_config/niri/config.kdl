@@ -72,6 +72,11 @@ blur {
 }
 
 window-rule {
+    geometry-corner-radius 4
+    clip-to-geometry true
+}
+
+window-rule {
     match app-id="^foot$"
     opacity 0.85
     background-effect {
