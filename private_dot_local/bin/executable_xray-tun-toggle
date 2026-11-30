@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if systemctl is-active --quiet xray-tun.service; then
+    sudo systemctl stop xray-tun.service
+    command -v notify-send >/dev/null 2>&1 && notify-send -t 2000 "Xray TUN" "OFF" || true
+else
+    sudo systemctl start xray-tun.service
+    command -v notify-send >/dev/null 2>&1 && notify-send -t 2000 "Xray TUN" "ON (xray0)" || true
+fi

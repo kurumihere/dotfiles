@@ -105,6 +105,7 @@ binds {
     Mod+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
     Mod+E hotkey-overlay-title="Open Files: Nautilus" { spawn "nautilus"; }
     Mod+B hotkey-overlay-title="Open Browser: Helium" { spawn "helium-browser"; }
+    Mod+P repeat=false hotkey-overlay-title="Toggle Xray TUN" { spawn "xray-tun-toggle"; }
 
     Mod+O repeat=false { toggle-overview; }
     Mod+Q repeat=false { close-window; }
