@@ -59,6 +59,7 @@ sbctl
 sudo
 swaybg
 telegram-desktop
+tmux
 tree-sitter-cli
 ttf-cascadia-mono-nerd
 unzip
