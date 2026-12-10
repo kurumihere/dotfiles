@@ -11,11 +11,11 @@ eza
 fastfetch
 fluxer-bin
 foot
+freemono-nerd
 fuzzel
 git
 github-cli
 gnome-text-editor
-gnu-free-fonts
 gst-libav
 gst-plugins-bad
 gst-plugins-base
