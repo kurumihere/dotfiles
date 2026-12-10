@@ -35,8 +35,8 @@
         "format-ethernet": " ",
         "format-wifi": " ",
         "format-disconnected": " ",
-        "tooltip-format-ethernet": "{ifname}: {ipaddr}\n {bandwidthDownBits}  {bandwidthUpBits}",
-        "tooltip-format-wifi": "{essid} ({signalStrength}%)\n{ipaddr}\n {bandwidthDownBits}  {bandwidthUpBits}",
+        "tooltip-format-ethernet": "{ifname}: {ipaddr}\nDownload: {bandwidthDownBits} Upload: {bandwidthUpBits}",
+        "tooltip-format-wifi": "{essid} ({signalStrength}%)\n{ipaddr}\nDownload: {bandwidthDownBits} Upload: {bandwidthUpBits}",
         "tooltip-format-disconnected": "Disconnected",
         "interval": 5
     },

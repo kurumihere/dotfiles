@@ -15,6 +15,7 @@ fuzzel
 git
 github-cli
 gnome-text-editor
+gnu-free-fonts
 gst-libav
 gst-plugins-bad
 gst-plugins-base
@@ -61,7 +62,6 @@ swaybg
 telegram-desktop
 tmux
 tree-sitter-cli
-ttf-firacode-nerd
 unzip
 vala
 vulkan-radeon
