@@ -57,6 +57,7 @@ python-yaml
 qt6ct
 ripgrep
 sbctl
+starship
 sudo
 swaybg
 telegram-desktop
