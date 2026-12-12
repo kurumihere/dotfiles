@@ -163,6 +163,12 @@ tooltip label {
     opacity: 0.6;
 }
 
+window.popup,
+window.popup decoration {
+    background: transparent;
+    box-shadow: none;
+}
+
 menu,
 .menu {
     background-color: #18151e;
