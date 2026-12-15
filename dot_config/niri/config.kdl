@@ -35,9 +35,13 @@ layout {
     default-column-width { proportion 0.5; }
 
     focus-ring {
-        width 2
-        active-color "#9f86d6"
-        inactive-color "#3d3649"
+        off
+    }
+
+    border {
+        width 1
+        active-color "#4a4159"
+        inactive-color "#4a4159"
     }
 }
 
