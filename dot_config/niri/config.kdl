@@ -46,7 +46,7 @@ layout {
 }
 
 spawn-at-startup "env" "GTK_THEME=Adwaita:dark" "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
-spawn-at-startup "swaybg" "-i" "/home/kurumi/pic/wlp/324186.jpg" "-m" "fill"
+spawn-at-startup "swaybg" "-i" "/home/kurumi/Pictures/wlp/324186.jpg" "-m" "fill"
 spawn-at-startup "waybar"
 spawn-at-startup "mako"
 
@@ -66,7 +66,7 @@ environment {
 
 hotkey-overlay { skip-at-startup; }
 prefer-no-csd
-screenshot-path "~/pic/screens/screenshot from %Y-%m-%d %H-%M-%S.png"
+screenshot-path "~/Pictures/screens/screenshot from %Y-%m-%d %H-%M-%S.png"
 
 blur {
     passes 2
