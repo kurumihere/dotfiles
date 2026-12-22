@@ -1,6 +1,6 @@
 * {
     font-family: "JetBrainsMono NF";
-    font-size: 14px;
+    font-size: 12pt;
     min-height: 0;
     border: none;
     border-radius: 0;
@@ -10,9 +10,9 @@
 }
 
 window#waybar {
-    background: rgba(21, 19, 26, 0.85);
+    background: rgba(21, 19, 26, 0.78);
     color: #f2eef5;
-    border-bottom: 2px solid #3d3649;
+    border-bottom: 1px solid #3d3649;
 }
 
 tooltip {
@@ -28,22 +28,25 @@ tooltip label {
 }
 
 #workspaces {
-    margin-left: 8px;
-    padding: 0;
-    background: transparent;
-    border-radius: 0;
+    margin: 0 10px;
 }
 
 #workspaces button {
-    min-width: 18px;
-    min-height: 10px;
-    margin: 6px 4px;
+    min-width: 14px;
+    min-height: 14px;
+    margin: 9px 3px;
     padding: 0;
     background: #4d445d;
     color: transparent;
     border-radius: 999px;
     box-shadow: none;
     font-size: 0;
+}
+
+#workspaces button label {
+    font-size: 0;
+    min-height: 0;
+    padding: 0;
 }
 
 #workspaces button:hover {
@@ -53,14 +56,8 @@ tooltip label {
 }
 
 #workspaces button.active {
-    min-width: 28px;
-    min-height: 10px;
-    margin: 6px 4px;
-    padding: 0;
+    min-width: 26px;
     background: #9f86d6;
-    color: transparent;
-    border-radius: 999px;
-    box-shadow: none;
 }
 
 #workspaces button.urgent {
@@ -83,18 +80,21 @@ tooltip label {
 }
 
 #clock {
+    margin: 0 14px 0 6px;
+}
+
+#clock.date {
+    margin: 5px 6px;
     padding: 0 6px;
-    font-size: 13px;
-    font-weight: 700;
-    color: #f2eef5;
-    background: transparent;
-    border-radius: 0;
-    margin: 0;
+    font-size: 14px;
+    font-weight: bold;
+    background: #d3c4ed;
+    color: #18151e;
+    border-radius: 5px;
 }
 
 #tray {
-    margin: 0 4px;
-    padding: 0;
+    margin-right: 8px;
 }
 
 #tray > .passive {
@@ -108,7 +108,7 @@ tooltip label {
 #network {
     margin: 0 6px;
     min-width: 20px;
-    min-height: 18px;
+    min-height: 22px;
     background-repeat: no-repeat;
     background-position: center;
     background-size: 16px 16px;
@@ -135,9 +135,9 @@ tooltip label {
 }
 
 #pulseaudio {
-    margin: 0 12px 0 6px;
+    margin: 0 6px;
     min-width: 20px;
-    min-height: 18px;
+    min-height: 22px;
     background-repeat: no-repeat;
     background-position: center;
     background-size: 16px 16px;

@@ -1,33 +1,25 @@
 {
     "layer": "top",
     "position": "top",
-    "height": 30,
+    "height": 32,
     "spacing": 0,
-    "modules-left": [
-        "niri/workspaces"
-    ],
-    "modules-center": [
-        "clock"
-    ],
-    "modules-right": [
-        "tray",
-        "network",
-        "pulseaudio"
-    ],
+    "modules-left": ["niri/workspaces"],
+    "modules-right": ["tray", "network", "pulseaudio", "clock#date", "clock"],
     "niri/workspaces": {
         "format": "",
         "all-outputs": false
     },
+    "clock#date": {
+        "format": "{:%b %e}",
+        "tooltip": false
+    },
     "clock": {
-        "format": "{:%H:%M <span color=\"#6b6377\">–</span> <span color=\"#9f86d6\">%d.%m</span>}",
-        "tooltip": false,
-        "interval": 1,
-        "justify": "center",
-        "align": 0.5
+        "format": "{:%H:%M}",
+        "tooltip": false
     },
     "tray": {
         "icon-size": 16,
-        "spacing": 6,
+        "spacing": 12,
         "show-passive-items": true
     },
     "network": {
