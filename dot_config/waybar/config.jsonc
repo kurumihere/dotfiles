@@ -4,7 +4,7 @@
     "height": 32,
     "spacing": 0,
     "modules-left": ["niri/workspaces"],
-    "modules-right": ["tray", "network", "pulseaudio", "clock#date", "clock"],
+    "modules-right": ["tray", "pulseaudio", "clock#date", "clock"],
     "niri/workspaces": {
         "format": "",
         "all-outputs": false
@@ -23,16 +23,6 @@
         "icon-size": 16,
         "spacing": 12,
         "show-passive-items": true
-    },
-    "network": {
-        "format": " ",
-        "format-ethernet": " ",
-        "format-wifi": " ",
-        "format-disconnected": " ",
-        "tooltip-format-ethernet": "{ifname}: {ipaddr}\nDownload: {bandwidthDownBits} Upload: {bandwidthUpBits}",
-        "tooltip-format-wifi": "{essid} ({signalStrength}%)\n{ipaddr}\nDownload: {bandwidthDownBits} Upload: {bandwidthUpBits}",
-        "tooltip-format-disconnected": "Disconnected",
-        "interval": 5
     },
     "pulseaudio": {
         "format": " ",

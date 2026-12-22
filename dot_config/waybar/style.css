@@ -105,35 +105,6 @@ tooltip label {
     -gtk-icon-effect: highlight;
 }
 
-#network {
-    margin: 0 6px;
-    min-width: 20px;
-    min-height: 22px;
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: 16px 16px;
-    background-image: url("/home/kurumi/.config/waybar/icons/adwaita/network-wired.svg");
-    color: #ffffff;
-}
-
-#network.ethernet {
-    background-image: url("/home/kurumi/.config/waybar/icons/adwaita/network-wired.svg");
-}
-
-#network.linked {
-    background-image: url("/home/kurumi/.config/waybar/icons/adwaita/network-wired-acquiring.svg");
-}
-
-#network.disconnected,
-#network.disabled {
-    background-image: url("/home/kurumi/.config/waybar/icons/adwaita/network-wired-disconnected.svg");
-    opacity: 0.6;
-}
-
-#network.wifi {
-    background-image: url("/home/kurumi/.config/waybar/icons/adwaita/network-wireless.svg");
-}
-
 #pulseaudio {
     margin: 0 6px;
     min-width: 20px;
