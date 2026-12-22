@@ -11,11 +11,13 @@
     },
     "clock#date": {
         "format": "{:%b %e}",
-        "tooltip": false
+        "tooltip": false,
+        "on-click": "python3 ~/.config/waybar/month_view.py"
     },
     "clock": {
         "format": "{:%H:%M}",
-        "tooltip": false
+        "tooltip": false,
+        "on-click": "python3 ~/.config/waybar/month_view.py"
     },
     "tray": {
         "icon-size": 16,
